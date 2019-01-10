@@ -76,3 +76,14 @@ This is a little bit slower but we can put this at runtime instead of compile ti
 We have the ability to put this inside if statement saying if this is something at
 runtime then do this.
 ```
+## Uniform variable syntax
+```
+$name = 'car';
+$car = array('name' => 'Jetta', 'year' => 2019);
+echo $$name['name'];
+// PHP 5: Warning: Illegal offset string 'name'
+// Evaluated as ${$name['name']}
+
+// PHP 7: Jetta
+// Evaluated as ($$name)['name']
+```
