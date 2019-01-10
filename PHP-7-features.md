@@ -64,12 +64,14 @@ $quick_deck = new class(52) {
 ```
 ## Arrays as constants
 * const is defined at compile time where as define get defines at runtime
-* Cannot use const is conditional statement (for eg if this is sometime at runtime do this else do something else)
+* Cannot use const is conditional statement (for eg if this is sometime at runtime do 
+this else do something else)
 ```
 PHP 5.6
 const APP_DIRS = array('app', 'incl', 'lib');
 
 PHP 7
 define ('APP_DIRS', array('app', 'incl', 'lib'));
-This is a little bit slower but we can put this at runtime instead of compile time. We have the ability to put this inside if statement saying if this is something at runtime then do this.
+This is a little bit slower but we can put this at runtime instead of compile time. We have 
+the ability to put this inside if statement saying if this is something at runtime then do this.
 ```
