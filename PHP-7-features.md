@@ -72,6 +72,7 @@ const APP_DIRS = array('app', 'incl', 'lib');
 
 PHP 7
 define ('APP_DIRS', array('app', 'incl', 'lib'));
-This is a little bit slower but we can put this at runtime instead of compile time. We have 
-the ability to put this inside if statement saying if this is something at runtime then do this.
+This is a little bit slower but we can put this at runtime instead of compile time. 
+We have the ability to put this inside if statement saying if this is something at
+runtime then do this.
 ```
