@@ -1,7 +1,10 @@
 ## Scalar Type Declarations and Return Type Declarations
-* There are three techniques you can do Type Declarations - none, coercive, strict 
+* There are three techniques you can do Type Declarations - no declaration, coercive, strict
+  * no declaration - return value as it is
+  * coercive declaration - coerces value before returning it
+  * strict declaration - raises an error if the type does not match
 * Types that can be used – array, bool, float, int, string 
-* 
+
 ```
 Scalar Type
 5.6
