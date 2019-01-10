@@ -29,3 +29,9 @@ declare(strict_types=1); - Use only for strict techniques
 function sum(int $a, int $b): int {
 }
 ```
+
+## Combine comparison operator (Spaceship operator) - <=>
+`$a  <=> $b`
+* Returns -1 when $a side is less than $b
+* Returns 0 when both sides are equal
+* Returns 1 when $b is less than $a
