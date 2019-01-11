@@ -81,6 +81,7 @@ runtime then do this.
 $name = 'car';
 $car = array('name' => 'Jetta', 'year' => 2019);
 echo $$name['name'];
+
 // PHP 5: Warning: Illegal offset string 'name'
 // Evaluated as ${$name['name']}
 
